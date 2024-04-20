@@ -51,3 +51,12 @@ praydog for creating REFramework.
 alphaZomega for his work on EMV, which heavily inspired this tool, and for his guidance.
 
 koune_samson, baronbeefbowl, b00marrows, Dimpleboob, mellamocarlos, hakz01, darckray, jenya66, lupercal2024, tempjen_90619 and others for testing.
+
+# 2. Usage
+## 2.1 - Installation
+
+Install Order:
+1. REFramework
+1. _ScriptCore
+1. MDF-XL
+1. Any mod utilizing MDF-XL
