@@ -143,4 +143,4 @@ Outfit Presets can be found in:
 ### [Enable_ExtraPatternMap]
 - True color replacer toggle. | Float 0.0 - 1.0
 ### [ExtraPatternMap_Color]
-- - The color of true color replacer. | Vec4 RGBA
+- The color of true color replacer. | Vec4 RGBA
