@@ -122,6 +122,8 @@ Outfit Presets can be found in:
 
 `[Dragons Dogma 2/reframework/data/MDF-XL/_Outfits/[OutfitPresetName].json]`
 
+Example mod can be found on the mod's [Nexus Page.](https://www.nexusmods.com/dragonsdogma2/mods/661?tab=files)
+
 # 3. Material Parameters
 
 ### [BaseColor]
