@@ -22,7 +22,9 @@ I'm getting a ScriptRunner Error Message when I boot up the game. It mentions so
 
 MDF-XL used to work, but now I'm getting 2 FPS, and ScriptRunner mentions something about a nil value.
 
-- MDF-XL encountered an issue it couldn't handle. If restarting the game doesn't resolve the problem, navigate to `[YourSteamLibrary/steamapps/common/Dragons Dogma 2/reframework/data/MDF-XL/]` and delete the `__Holders` folder.
+- MDF-XL encountered an issue it couldn't handle. If restarting the game doesn't resolve the problem, navigate to
+
+`[YourSteamLibrary/steamapps/common/Dragons Dogma 2/reframework/data/MDF-XL/]` and delete the `__Holders` folder.
 
 If none of the above, then contact me on the Modding Haven discord server, or submit a bug report.
 
@@ -87,7 +89,9 @@ Starting from the top:
 - 'Material Count' displays the number of materials used by currently equipped armor type. Can be toggled in the settings.
 - 'Preset' the currently active preset for that armor type. Functions the same way as in the MDF-XL menu.
 - '[Enter Preset Name Here]' is where you can input the name of your preset. It's recommended to avoid using special characters.
-- 'Save Preset' saves the current preset to `[PresetName].json` found in `[Dragons Dogma 2/reframework/data/MDF-XL/[ArmorType]/[SubArmorType]/[MeshName]/[PresetName].json]` The tooltip will tell you the exact path.
+- 'Save Preset' saves the current preset to `[PresetName].json` found in:
+
+ `[Dragons Dogma 2/reframework/data/MDF-XL/[ArmorType]/[SubArmorType]/[MeshName]/[PresetName].json]` The tooltip will tell you the exact path.
 - 'Mesh Path' displays the mesh path of the currently equipped armor in the game files. Can be toggled in the settings.
 - 'MDF Path' displays the mdf path of the currently equipped armor in the game files. Can be toggled in the settings.
 ### Mesh Editor 
@@ -103,11 +107,40 @@ Allows you to adjust the parameters of the materials for the currently equipped 
 
 ## 2.4 - MDF-XL - Outfit Manager
 Similar to the MDF-XL window, but unlike that window, changing a preset here does not apply immediately. This is intentional to allow for quickly building outfit presets.
-- [Save Outfit Preset] saves the current preset to `[OutfitPresetName].json` found in `[Dragons Dogma 2/reframework/data/MDF-XL/_Outfits/[OutfitPresetName].json`
+- [Save Outfit Preset] saves the current preset to `[OutfitPresetName].json` found in:
+
+`[Dragons Dogma 2/reframework/data/MDF-XL/_Outfits/[OutfitPresetName].json`
 
 ## 2.5 - Packing an MDF-XL Mod
 You only need to pack your presets, you can include multiple presets in the same archive. 
 
-Presets can be found in `[Dragons Dogma 2/reframework/data/MDF-XL/[ArmorType]/[SubArmorType]/[MeshName]/[PresetName].json]`
+Presets can be found in:
 
-Outfit Presets can be found in `[Dragons Dogma 2/reframework/data/MDF-XL/_Outfits/[OutfitPresetName].json]`
+`[Dragons Dogma 2/reframework/data/MDF-XL/[ArmorType]/[SubArmorType]/[MeshName]/[PresetName].json]`
+
+Outfit Presets can be found in:
+
+`[Dragons Dogma 2/reframework/data/MDF-XL/_Outfits/[OutfitPresetName].json]`
+
+# 3. Material Parameters
+
+### [BaseColor]
+- ALBD tint. | Vec4 RGBA
+### [BaseDetail_TilingScale]
+- Detail map tiling scale. | Float
+### [BrainwashRate]
+- Dragonsplague overlay toggle. | Float 0.0 - 1.0
+### [Brainwash_Color]
+- Dragonsplague overlay color. | Vec4 RGBA
+### [DragonGrade_Enable]
+- Wyrmfire overlay toggle. | Float 0.0 - 1.0
+### [Emissive_Enable]
+- Emissive toggle. | Float 0.0 - 1.0
+### [EmissiveColor1]
+- Primary emissive color. | Vec4 RGBA
+### [EmissiveColor2]
+- Secondary emissive color. | Vec4 RGBA
+### [Enable_ExtraPatternMap]
+- True color replacer toggle. | Float 0.0 - 1.0
+### [ExtraPatternMap_Color]
+- - The color of true color replacer. | Vec4 RGBA
