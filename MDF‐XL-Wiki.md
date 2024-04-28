@@ -126,6 +126,8 @@ Example mod can be found on the mod's [Nexus Page.](https://www.nexusmods.com/dr
 
 # 3. Material Parameters
 
+### [AlphaTestRef]
+- ATOC R channel balance. | Float 0.0 - 1.0
 ### [BaseColor]
 - ALBD tint. | Vec4 RGBA
 ### [BaseDetail_TilingScale]
@@ -134,6 +136,8 @@ Example mod can be found on the mod's [Nexus Page.](https://www.nexusmods.com/dr
 - Dragonsplague overlay toggle. | Float 0.0 - 1.0
 ### [Brainwash_Color]
 - Dragonsplague overlay color. | Vec4 RGBA
+### [Brainwash_LightInfulence]
+- ATOC B channel strength on Dragonsplague overlay. | Float 0.0 - 1.0
 ### [DragonGrade_Enable]
 - Wyrmfire overlay toggle. | Float 0.0 - 1.0
 ### [Emissive_Enable]
