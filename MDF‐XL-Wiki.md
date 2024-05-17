@@ -13,7 +13,7 @@ MDF-XL consists of three main components: **MDF-XL, MDF-XL Editor**, and the **M
 ## 1.2 - Reporting a bug
 If you're experiencing crashes or technical difficulties, please upload a screenshot of the error under 'ScriptRunner' along with your re2_framework_log.txt file from the game's root folder.
 
-If the error is specific to a mesh or material, please enable Debug Mode in the MDF-XL settings before uploading your re2_framework_log.txt. Debug Mode is disabled by default.
+Please also enable Debug Mode in the MDF-XL settings before uploading your re2_framework_log.txt. Debug Mode is disabled by default.
 
 ## 1.3 - Troubleshooting
 I'm getting a ScriptRunner Error Message when I boot up the game. It mentions something about hotkeys.
