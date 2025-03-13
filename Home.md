@@ -5,6 +5,7 @@
   - [1.1 Install](https://github.com/SilverEzredes/MDF-XL/wiki/1.1-Install)
   - [1.2 Troubleshooting](https://github.com/SilverEzredes/MDF-XL/wiki/1.2-Troubleshooting)
   - [1.3 Reporting a Bug](https://github.com/SilverEzredes/MDF-XL/wiki/1.3-Reporting-a-Bug)
+  - [1.4 Update Loop](https://github.com/SilverEzredes/MDF-XL/wiki/1.4-Update-Loop)
 ***
 
 ### Discord:
