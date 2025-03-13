@@ -11,6 +11,7 @@
   - [2.1 Preset Manager](https://github.com/SilverEzredes/MDF-XL/wiki/2.1-Preset-Manager)
   - [2.2 Editor](https://github.com/SilverEzredes/MDF-XL/wiki/2.2-Editor)
   - [2.3 Body Editor](https://github.com/SilverEzredes/MDF-XL/wiki/2.3-Body-Editor)
+  - [2.4 Color Palette Editor](https://github.com/SilverEzredes/MDF-XL/wiki/2.4-Color-Palette-Editor)
 ***
 
 ### Discord:
