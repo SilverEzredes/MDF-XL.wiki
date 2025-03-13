@@ -1,7 +1,8 @@
 # Welcome to the MDF-XL Wiki!
 
 ### Table of Contents:
-> 1. [About]
+- [1. ABOUT](https://github.com/SilverEzredes/MDF-XL/wiki/1.-ABOUT)
+  - [1.1 Install](https://github.com/SilverEzredes/MDF-XL/wiki/1.1-Install)
 ***
 
 ### Discord:
