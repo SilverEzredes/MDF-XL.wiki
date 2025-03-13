@@ -13,6 +13,6 @@
   - [2.4 Color Palette Editor](https://github.com/SilverEzredes/MDF-XL/wiki/2.4-Color-Palette-Editor)
   - [2.5 Outfit Manager](https://github.com/SilverEzredes/MDF-XL/wiki/2.5-Outfit-Manager)
   - [2.6 Layered Weapons](https://github.com/SilverEzredes/MDF-XL/wiki/2.6-Layered-Weapons)
-- [3. Packaging Presets as Mods](https://github.com/SilverEzredes/MDF-XL/wiki/3-Packaging-Presets-as-Mods)
+- [3. Packaging Presets as Mods](https://github.com/SilverEzredes/MDF-XL/wiki/3.-Packaging-Presets-as-Mods)
 ---
 - [Legacy Wiki for Dragon's Dogma 2](https://github.com/SilverEzredes/MDF-XL/wiki/MDF%E2%80%90XL-Wiki-(DD2))
