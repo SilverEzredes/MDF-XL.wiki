@@ -13,6 +13,7 @@
   - [2.3 Body Editor](https://github.com/SilverEzredes/MDF-XL/wiki/2.3-Body-Editor)
   - [2.4 Color Palette Editor](https://github.com/SilverEzredes/MDF-XL/wiki/2.4-Color-Palette-Editor)
   - [2.5 Outfit Manager](https://github.com/SilverEzredes/MDF-XL/wiki/2.5-Outfit-Manager)
+  - [2.6 Layered Weapons](https://github.com/SilverEzredes/MDF-XL/wiki/2.6-Layered-Weapons)
 ***
 
 ### Discord:
