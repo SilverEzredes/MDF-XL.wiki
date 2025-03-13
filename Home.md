@@ -3,6 +3,7 @@
 ### Table of Contents:
 - [1. ABOUT](https://github.com/SilverEzredes/MDF-XL/wiki/1.-ABOUT)
   - [1.1 Install](https://github.com/SilverEzredes/MDF-XL/wiki/1.1-Install)
+  - [1.2 Troubleshooting](https://github.com/SilverEzredes/MDF-XL/wiki/1.2-Troubleshooting)
 ***
 
 ### Discord:
