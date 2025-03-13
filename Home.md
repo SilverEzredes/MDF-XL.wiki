@@ -9,6 +9,7 @@
   - [1.5 Credits](https://github.com/SilverEzredes/MDF-XL/wiki/1.5-Credits)
 - [2. USAGE](https://github.com/SilverEzredes/MDF-XL/wiki/2.-USAGE)
   - [2.1 Preset Manager](https://github.com/SilverEzredes/MDF-XL/wiki/2.1-Preset-Manager)
+  - [2.2 Editor](https://github.com/SilverEzredes/MDF-XL/wiki/2.2-Editor)
 ***
 
 ### Discord:
