@@ -7,6 +7,7 @@
   - [1.3 Reporting a Bug](https://github.com/SilverEzredes/MDF-XL/wiki/1.3-Reporting-a-Bug)
   - [1.4 Update Loop](https://github.com/SilverEzredes/MDF-XL/wiki/1.4-Update-Loop)
   - [1.5 Credits](https://github.com/SilverEzredes/MDF-XL/wiki/1.5-Credits)
+- [2. USAGE](https://github.com/SilverEzredes/MDF-XL/wiki/2.-USAGE)
 ***
 
 ### Discord:
