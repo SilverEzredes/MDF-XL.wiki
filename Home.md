@@ -16,6 +16,8 @@
   - [2.6 Layered Weapons](https://github.com/SilverEzredes/MDF-XL/wiki/2.6-Layered-Weapons)
 - [3. Packaging Presets as Mods](https://github.com/SilverEzredes/MDF-XL/wiki/3.-Packaging-Presets-as-Mods)
 ***
-
+- [HQ Preview Video Playlist](https://www.youtube.com/watch?v=hhjnLxye6AI&list=PL0g-tMODzNhb7yLUIp0gkte2Cdpkxb4HC)
+- [Legacy Wiki for Dragon's Dogma 2](https://github.com/SilverEzredes/MDF-XL/wiki/MDF%E2%80%90XL-Wiki-(DD2))
+***
 ### Discord:
 [<img src="https://github.com/Modding-Haven/.github/blob/main/MHBranding/MH_Banner_1400x200.png">](https://discord.gg/modding-haven-718224210270617702)
