@@ -20,4 +20,4 @@
 - [Legacy Wiki for Dragon's Dogma 2](https://github.com/SilverEzredes/MDF-XL/wiki/MDF%E2%80%90XL-Wiki-(DD2))
 ***
 ### Discord:
-[<img src="https://github.com/Modding-Haven/.github/blob/main/MHBranding/MH_Banner_1400x200.png">](https://discord.gg/modding-haven-718224210270617702)
+[<img src="https://github.com/Modding-Haven/.github/blob/main/MHBranding/MH_Banner_1400x200.png">](https://discord.gg/9Vr2SJ3)
